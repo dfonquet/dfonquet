@@ -66,7 +66,8 @@ This GitHub is where I build labs, compare design options, and break things on p
 
 ## Technical Focus
 
-<details open>
+<details >
+  
 <summary><strong>Service Provider & Network Design</strong></summary>
 
 - IP/MPLS architecture, L2VPN, L3VPN, and EVPN
