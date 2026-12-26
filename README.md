@@ -20,7 +20,7 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=84B135&center=true&vCenter=true&width=850&lines=Service+Provider+%7C+IP%2FMPLS+%7C+Network+Automation;CCIE+SP+%7C+JNCIE-SP+%7C+CCDE+Candidate;AI-Assisted+Engineering+%7C+AI+Agents;Build+the+lab.+Break+the+network.;Understand+the+protocol.+Automate+the+workflow." alt="Service Provider networking, certification studies, AI-assisted engineering, and AI agents">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=84B135&center=true&vCenter=true&width=850&lines=Service+Provider+%7C+IP%2FMPLS+%7C+Network+Automation;Pursuing+CCIE+SP%2C+JNCIE-SP+%26+CCDE;AI-Assisted+Engineering+%7C+AI+Agents;Build+the+lab.+Break+the+network.;Understand+the+protocol.+Automate+the+workflow." alt="Service Provider networking, certification studies, AI-assisted engineering, and AI agents">
 </p>
 
 ## About Me
@@ -40,37 +40,29 @@ This GitHub is where I build labs, compare design options, and break things on p
   <img src="https://img.shields.io/badge/Juniper_Junos-84B135?style=for-the-badge&logo=junipernetworks&logoColor=white" alt="Juniper Junos">
   <img src="https://img.shields.io/badge/FortiGate-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet FortiGate">
   <img src="https://img.shields.io/badge/Check_Point-E6007E?style=for-the-badge&logo=checkpoint&logoColor=white" alt="Check Point">
-  <img src="https://img.shields.io/badge/Cisco_Meraki-67B346?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Meraki">
-  <img src="https://img.shields.io/badge/Cisco_Wireless-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Wireless">
-  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge" alt="Windows Server">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux">
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
   <img src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=for-the-badge" alt="AWS Cloud">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/EVE--NG-2563EB?style=for-the-badge&logo=cloudscale&logoColor=white" alt="EVE-NG">
   <img src="https://img.shields.io/badge/Containerlab-0EA5E9?style=for-the-badge&logo=docker&logoColor=white" alt="Containerlab">
-  <img src="https://img.shields.io/badge/Cisco_CML-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco CML">
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
   <img src="https://img.shields.io/badge/AI_Assisted_Engineering-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="AI-assisted engineering">
-  <img src="https://img.shields.io/badge/AI_Agents-0F766E?style=for-the-badge&logo=probot&logoColor=white" alt="AI agents">
 </p>
 
 ## Featured Projects
 
 | Project | Engineering Scope | Core Technologies |
 | :--- | :--- | :--- |
-| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="25" alt="Cisco"> **[CCIE-SP Master Lab](https://github.com/dfonquet/ccie-sp-master-lab)** | A 30-node Service Provider study lab with topology profiles, phased configuration deployment, and automation workflows. | `Python` `Containerlab` `IOS XRd` `IOL-XE` |
+| <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="25" alt="Cisco"> **[CCIE-SP Master Lab](https://github.com/dfonquet/ccie-sp-master-lab)** | A multi-profile Service Provider study lab. The Master topology defines 38 nodes and 57 links, with separate Inter-AS, SRv6, and Full Dataplane profiles. | `Python` `Containerlab` `IOS XRd` `IOL-XE` |
 | <img src="https://cdn.simpleicons.org/junipernetworks/84B135" width="25" alt="Juniper"> **[JNCIE-SP Master Lab](https://github.com/dfonquet/jncie-sp-master-lab)** | A Juniper study platform with dual-stack IS-IS, topology generation, and automated acceptance workflows. | `Juniper vMX` `Containerlab` `PyEZ` `NETCONF` |
 | <img src="https://cdn.simpleicons.org/githubactions/2088FF" width="25" alt="GitHub Actions"> **[CCIE-SP NetOps Automation](https://github.com/dfonquet/CCIE-SP-NetOps-Automation)** | Configuration parsing, topology data, template generation, network validation, and operational evidence for IOS XR labs. | `Python` `Ansible` `Jinja2` `pyATS` |
 | <img src="https://cdn.simpleicons.org/cisco/1BA0D7" width="25" alt="Cisco"> **[MPLS Lab](https://github.com/dfonquet/MPLS_LAB)** | Hands-on exercises exploring MPLS forwarding, LDP, MP-BGP, and Layer 3 VPN services. | `Cisco IOS XR` `MPLS` `LDP` `L3VPN` |
-| <img src="https://cdn.simpleicons.org/python/3776AB" width="25" alt="Python"> **[IPv6 Project Calculator](https://github.com/dfonquet/Ipv6_project_calculator)** | A Python tool for IPv6 prefix calculations and network address planning. | `Python` `IPv6` `Address Planning` |
+| <img src="https://cdn.simpleicons.org/python/3776AB" width="25" alt="Python"> **[IPv6 Project Calculator](https://github.com/dfonquet/Ipv6_project_calculator)** | A Python desktop calculator for IPv4 and IPv6 subnet planning, including point-to-point links based on RFC 3021 and RFC 6164. | `Python` `IPv4` `IPv6` `Address Planning` |
 | <img src="https://cdn.simpleicons.org/html5/E34F26" width="25" alt="HTML5"> **[TechVortexHub](https://github.com/dfonquet/TechVortexHub)** | The repository behind my personal website, technical portfolio, and engineering blog at [danielfonque.com](https://danielfonque.com/). | `HTML` `CSS` `JavaScript` |
-| <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="25" alt="Chrome"> **[LexiFlash](https://github.com/dfonquet/LexiFlash)** | A browser extension for looking up Spanish word definitions while reading. | `JavaScript` `Chrome Extension` `Manifest V3` |
+| <img src="https://cdn.simpleicons.org/googlechrome/4285F4" width="25" alt="Chrome"> **[LexiFlash](https://github.com/dfonquet/LexiFlash)** | A browser extension that explains networking, cloud, and security terms on any webpage, with links to RFCs and vendor documentation. | `JavaScript` `Chrome Extension` `Manifest V3` |
 
-> Personal learning and engineering projects. Each repository documents its scope, prerequisites, validation results, and limitations.
+> Personal learning and engineering projects, at different stages of development.
 
 ## Technical Focus
 
@@ -156,10 +148,20 @@ This GitHub is where I build labs, compare design options, and break things on p
   <a href="https://www.credly.com/badges/95002873-8f9d-499b-9440-0a4ac097c7fc/linked_in_profile">
     <img src="https://img.shields.io/badge/Cisco-Cisco_Champion_2025-39A9E1?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0F5F8F" alt="Cisco Champion 2025">
   </a>
+  <a href="https://www.credly.com/badges/ce285a84-d0e7-4d3c-9235-01f469d764d9/linked_in_profile">
+    <img src="https://img.shields.io/badge/Cisco-Insider_Champion_2026-39A9E1?style=for-the-badge&logo=cisco&logoColor=white&labelColor=0F5F8F" alt="Cisco Insider Champion 2026">
+  </a>
   <a href="https://www.credly.com/badges/fba7fe44-602f-4493-8bae-97f51e191166/linked_in_profile">
     <img src="https://img.shields.io/badge/Juniper-Legendary_Champion_2026-9AD94F?style=for-the-badge&logo=junipernetworks&logoColor=white&labelColor=4E7D22" alt="Juniper Legendary Champion 2026">
   </a>
 </p>
+
+## Selected Technical Writing
+
+- [IPv6 Essentials: ICMPv6 and NDP](https://community.cisco.com/t5/networking-knowledge-base/ipv6-essentials-icmpv6-and-ndp/ta-p/5024137) — Cisco Community Spotlight Award, Best Publication 2024
+- [IOS XR Network State Collection Engine](https://danielfonque.com/Blog/ios-xr-network-state-collection-engine.html)
+- [OSPF to IS-IS, SR-MPLS, RR Design, NAT, and SR-TE Groundwork](https://danielfonque.com/Blog/ccie-sp-ospf-isis-sr-mpls-migration.html)
+- [Building My Own Cybersecurity Research Lab, Part I](https://danielfonque.com/Blog/red-team-research-part-i.html)
 
 ## Current Learning & Research Interests
 
@@ -189,7 +191,7 @@ My study environments include **EVE-NG, Containerlab, and Cisco CML**, with comp
 
 <p align="center">
   <img
-    src="https://github-readme-streak-stats.herokuapp.com?user=dfonquet&theme=dark&hide_border=true"
+    src="https://streak-stats.demolab.com?user=dfonquet&theme=dark&hide_border=true"
     height="165"
     alt="GitHub contribution streak"
   >
