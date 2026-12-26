@@ -187,25 +187,21 @@ My study environments include **EVE-NG, Containerlab, and Cisco CML**, with comp
 
 ## GitHub Activity
 
-<details>
-<summary><strong>View Contribution Activity</strong></summary>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dfonquet&theme=github-dark&hide_border=true&area=true&color=C9D1D9&title_color=84B135&line=84B135&point=FFFFFF&area_color=84B135&radius=8&height=300&days=31&custom_title=Contribution%20Activity"
+    width="95%"
+    alt="GitHub contribution activity over the last 31 days"
+  >
+</p>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com?user=dfonquet&theme=dark&hide_border=true"
+    src="https://streak-stats.demolab.com?user=dfonquet&theme=dark&hide_border=true&ring=84B135&fire=84B135&currStreakLabel=84B135"
     height="165"
     alt="GitHub contribution streak"
   >
 </p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=dfonquet&theme=github-dark&hide_border=true"
-    width="95%"
-    alt="GitHub contribution activity graph"
-  >
-</p>
-
 </details>
 
 ---
