@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" width="1200" height="530" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest"><title id="t">CCIE SP Master Lab physical topology, 38 nodes and 57 links</title>
+<defs><g id="r"><path d="M-20 -5V6C-20 11 -11 14 0 14S20 11 20 6V-5Z" fill="#2B6C93" stroke="#173F57" stroke-width="1.2"/><ellipse cy="-5" rx="20" ry="8.5" fill="#4B90B8" stroke="#173F57" stroke-width="1.2"/><path d="M-12 -8L-4 -6M-7.500 -8.600L-3.500 -5.900L-8 -4.700M12 -2L4 -4M7.500 -1.400L3.500 -4.100L8 -5.300M3 -7L10 -9.500M6 -10L10.500 -9.600L8.500 -7M-3 -3L-10 -.5M-6 0L-10.500 -.4L-8.500 -3" fill="none" stroke="#fff" stroke-width="1.3"/></g>
+<g id="s"><rect x="-10" y="-15" width="20" height="30" rx="1.500" fill="#D9DEE2" stroke="#444C52" stroke-width="1.2"/><path d="M-6 -10H6M-6 -5H6M-6 0H6" stroke="#444C52" stroke-width="1.2"/><circle cx="5" cy="10" r="1.500" fill="#444C52"/></g></defs>
+<rect x=".5" y=".5" width="1199" height="529" fill="#fff" stroke="#B8BFC4"/>
+<rect x="40" y="92" width="742" height="358" fill="#F3F7FA" stroke="#6B7780" stroke-dasharray="7 4"/><rect x="820" y="92" width="362" height="312" fill="#F7F6EF" stroke="#6B7780" stroke-dasharray="7 4"/>
+<g font-family="Arial,Helvetica,'Liberation Sans',sans-serif" fill="#1D2327">
+<path d="M650 218L470 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M470 218L290 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M650 328L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M470 328L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M650 218L650 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M470 218L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M290 218L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M650 218L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M650 328L470 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M585 130L650 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M585 130L650 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M715 130L650 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M715 130L650 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M405 412L470 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M405 412L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M535 412L470 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M535 412L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M225 130L290 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M225 130L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M355 130L290 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M355 130L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M380 250L470 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M380 250L290 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M380 296L470 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M380 296L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M585 130L566 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M585 130L650 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M715 130L650 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M715 130L740 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M405 412L365 488" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M405 412L470 488" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M535 412L470 488" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M535 412L575 488" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M225 130L185 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M225 130L290 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M355 130L290 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M355 130L380 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M566 40L504 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M380 40L442 40" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M290 218L100 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M290 328L100 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M100 218L100 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M290 328L100 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M135 130L290 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M135 130L100 218" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M190 412L290 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M190 412L100 328" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M650 218L870 218" stroke="#B3261E" stroke-width="2"/>
+<path d="M870 218L945 145" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M870 218L945 338" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M945 145L1050 145" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M945 338L1050 338" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M1050 145L1050 238" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M1050 238L1050 338" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M1050 145L1140 192" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M1050 238L1140 192" stroke="#3E474D" stroke-width="1.3"/>
+<path d="M1050 338L1050 488" stroke="#3E474D" stroke-width="1.3"/>
+<use href="#r" transform="translate(100 218) scale(1)"/>
+<use href="#r" transform="translate(100 328) scale(1)"/>
+<use href="#r" transform="translate(290 218) scale(1)"/>
+<use href="#r" transform="translate(290 328) scale(1)"/>
+<use href="#r" transform="translate(470 218) scale(1)"/>
+<use href="#r" transform="translate(470 328) scale(1)"/>
+<use href="#r" transform="translate(650 218) scale(1)"/>
+<use href="#r" transform="translate(650 328) scale(1)"/>
+<use href="#r" transform="translate(380 250) scale(1)"/>
+<use href="#r" transform="translate(380 296) scale(1)"/>
+<use href="#r" transform="translate(135 130) scale(1)"/>
+<use href="#r" transform="translate(225 130) scale(1)"/>
+<use href="#r" transform="translate(355 130) scale(1)"/>
+<use href="#r" transform="translate(585 130) scale(1)"/>
+<use href="#r" transform="translate(715 130) scale(1)"/>
+<use href="#r" transform="translate(190 412) scale(1)"/>
+<use href="#r" transform="translate(405 412) scale(1)"/>
+<use href="#r" transform="translate(535 412) scale(1)"/>
+<use href="#r" transform="translate(185 40) scale(0.8)"/>
+<use href="#r" transform="translate(290 40) scale(0.8)"/>
+<use href="#r" transform="translate(380 40) scale(0.8)"/>
+<use href="#r" transform="translate(442 40) scale(0.8)"/>
+<use href="#r" transform="translate(504 40) scale(0.8)"/>
+<use href="#r" transform="translate(566 40) scale(0.8)"/>
+<use href="#r" transform="translate(650 40) scale(0.8)"/>
+<use href="#r" transform="translate(740 40) scale(0.8)"/>
+<use href="#r" transform="translate(365 488) scale(0.8)"/>
+<use href="#r" transform="translate(470 488) scale(0.8)"/>
+<use href="#r" transform="translate(575 488) scale(0.8)"/>
+<use href="#s" transform="translate(100 488) scale(1)"/>
+<use href="#r" transform="translate(870 218) scale(1)"/>
+<use href="#r" transform="translate(945 145) scale(1)"/>
+<use href="#r" transform="translate(1050 145) scale(1)"/>
+<use href="#r" transform="translate(1050 238) scale(1)"/>
+<use href="#r" transform="translate(1050 338) scale(1)"/>
+<use href="#r" transform="translate(945 338) scale(1)"/>
+<use href="#r" transform="translate(1140 192) scale(1)"/>
+<use href="#s" transform="translate(1050 488) scale(1)"/>
+<text x="76" y="224" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P7</text>
+<text x="76" y="334" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P8</text>
+<text x="268" y="241" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P5</text>
+<text x="314" y="351" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P6</text>
+<text x="470" y="199" font-size="16" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P3</text>
+<text x="494" y="351" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P4</text>
+<text x="689" y="242" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P1</text>
+<text x="674" y="334" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">P2</text>
+<text x="405" y="256" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">RR1</text>
+<text x="405" y="302" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">RR2</text>
+<text x="110" y="136" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE7</text>
+<text x="200" y="136" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE5</text>
+<text x="380" y="136" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE6</text>
+<text x="560" y="136" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE1</text>
+<text x="740" y="136" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE2</text>
+<text x="165" y="418" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE8</text>
+<text x="380" y="418" font-size="16" text-anchor="end" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE3</text>
+<text x="560" y="418" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">PE4</text>
+<text x="185" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE7</text>
+<text x="290" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE8</text>
+<text x="380" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE9</text>
+<text x="442" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C2</text>
+<text x="504" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">C1</text>
+<text x="566" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE1</text>
+<text x="650" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE2</text>
+<text x="740" y="24" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE3</text>
+<text x="365" y="515" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE4</text>
+<text x="470" y="515" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE5</text>
+<text x="575" y="515" font-size="15" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CE6</text>
+<text x="118" y="494" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">AUTO1</text>
+<text x="896" y="224" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ASBR-ISP2</text>
+<text x="945" y="126" font-size="16" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP2-P1</text>
+<text x="1050" y="126" font-size="16" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP2-P3</text>
+<text x="1075" y="258" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP2-P4</text>
+<text x="1075" y="344" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP2-P5</text>
+<text x="945" y="369" font-size="16" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP2-P2</text>
+<text x="1140" y="173" font-size="16" text-anchor="middle" font-weight="400" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">RR-ISP2</text>
+<text x="1068" y="494" font-size="16" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">SOURCE1</text>
+<text x="802" y="206" font-size="14" text-anchor="middle" font-weight="400" fill="#B3261E" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">10.255.0.94/31</text>
+<text x="758" y="440" font-size="17" text-anchor="end" font-weight="700" fill="#1D2327" stroke="#F3F7FA" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP-1  AS 500</text>
+<text x="832" y="394" font-size="17" text-anchor="start" font-weight="700" fill="#1D2327" stroke="#F7F6EF" stroke-width="4" paint-order="stroke" stroke-linejoin="round">ISP-2  AS 65002</text>
+<path d="M700 466H1000M700 466V518H1000V466M700 492H1000" fill="none" stroke="#6B7780"/>
+<text x="710" y="485" font-size="16" text-anchor="start" font-weight="700" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">CCIE SP Master Lab</text>
+<text x="710" y="511" font-size="14" text-anchor="start" font-weight="400" fill="#1D2327" stroke="#fff" stroke-width="4" paint-order="stroke" stroke-linejoin="round">38 nodes, 57 links. XRd 24.2.11, IOL 17.12</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1YTE5YjQ5Ny0xMTZmLTQ3ZjgtOWJiYS1iODFjNzljMGMxNDMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCjJpwvqGRCoNMOlQ8V3g7oAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0YTQ2ZjNhMC01NWU4LTQ0ZTItOTg0OC05ZTJmM2UzZmFmMDhscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoU4y2YzAnQSHxy/MdUfQidwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg1Xni6HFtymP469IKk/05/lG0endL1GmwJb+MQljEEb6kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaA59IyJXB/1W4fU5R0EF/YsAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIMksy+C1hMu5sX3zZTo4fdar5QPaim8bsItdNXyU0jE3ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTsDZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVhMTliNDk3LTExNmYtNDdmOC05YmJhLWI4MWM3OWMwYzE0My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjVlN2U3NzUzLWZiZTQtNDBjNy05ZjBiLWEwZTA0Nzc4NjlmZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDVeeLocW3KY/jr0gqT/Tn+UbR6d0vUabAlv4xCWMQRvqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggatuARl2MGmzu7Ax1J3VnqvImejA9eAT5NlGo6jRVidmiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggfgGCUzBuQ1ycI4Ed3IJqT4YsB/Oc06FTuHARxb1y49x0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQPvm/i8ZHE5Fd6eTrDVBQAgSr8+++LWrJ5Q4/IiaEXgWBPHjjcR4oKsFuZYfiJg01q0X4TUyfwdlZcffe0qUyA0=</c2pa:manifest></metadata></svg>
